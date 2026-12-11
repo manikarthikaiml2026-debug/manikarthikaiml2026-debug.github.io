@@ -10,3 +10,5 @@ pnpm dev
 ```
 
 Pushing to `main` runs the GitHub Pages deployment workflow.
+
+GitHub Pages publishes the generated Vite build through that workflow.
